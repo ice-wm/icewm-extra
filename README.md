@@ -29,6 +29,7 @@ themes included
 + K-ath-Leen
 + LightBox
 + Natural
++ Nitrogen
 + No.15
 + OpenLook-shaped
 + SilverXP
