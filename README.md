@@ -31,6 +31,7 @@ themes included
 + Natural
 + Nitrogen
 + No.15
++ Oktan
 + OpenLook-shaped
 + SilverXP
 + SkyBox
