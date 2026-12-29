@@ -2,6 +2,10 @@ icewm-extra
 ===========
 
 Package `icewm-extra` contains extra themes for IceWM.
+IceWM can already install these themes automatically.
+Do `icewm -i list` for the list of extra themes.
+Install a theme as in `icewm -i Crux-Teal`.
+Then restart icewm with `icewm -r -t Crux-Teal`.
 
 themes included
 ===============
