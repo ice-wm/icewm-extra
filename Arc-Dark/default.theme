@@ -1,6 +1,7 @@
 ThemeName="Arc-Dark"
 ThemeDescription="Arc-Dark theme for IceWM"
 ThemeAuthor="Aethus"
+ThemeWebsite="https://github.com/Brottweiler/Arc-Dark"
 Look=flat
 
 #Taskbar

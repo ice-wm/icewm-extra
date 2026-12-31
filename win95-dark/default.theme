@@ -1,5 +1,6 @@
 ThemeDescription="Basic dark theme based on win95"
 ThemeAuthor="Christoffer Tibell"
+ThemeWebsite="https://github.com/Brottweiler/win95-dark"
 Look=win95
 TitleButtonsRight="x  mir"
 TitleButtonsSupported="xmirs"
