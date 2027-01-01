@@ -1,6 +1,7 @@
 ThemeDescription              = "Nitrogen is an IceWM theme inspired by the KDE Oxygen theme"
 ThemeAuthor                   = "jcsl and Marcus Moeller"
 ThemeWebsite                  = "https://www.opendesktop.org/p/1018258"
+License                       = "GPL-2"
 
 Look                          = flat
 RolloverButtonsSupported      = 1
